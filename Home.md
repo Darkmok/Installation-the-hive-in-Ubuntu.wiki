@@ -51,17 +51,17 @@ rpc_address: '127.0.0.1' # address for clients
 hints_directory:  '/var/lib/cassandra/hints'
 -------------------------------------------------------
 
-# Reiniciamos y habilitamos el servicio para que inicie con la máquina
+Reiniciamos y habilitamos el servicio para que inicie con la máquina
 sudo systemctl restart cassandra
 sudo systemctl enable cassandra
 
-# Si queremos revisar la escucha del puerto debemos instalar net-tools con:
+Si queremos revisar la escucha del puerto debemos instalar net-tools con:
 sudo apt install net-tools
 
-# Verificamos
+Verificamos
 netstat -an | grep 7000
 
-# Instalación de Elastic
+Instalación de Elastic
 
 sudo apt install elasticsearch -y
 sudo systemctl start elasticsearch
@@ -69,7 +69,7 @@ sudo systemctl enable elasticsearch
 
 netstat -an | grep 9200
 
-# Instalación The Hive
+Instalación The Hive
 sudo apt-get install thehive4 -y
 
 sudo chown thehive:thehive -R /opt/thp/thehive/index
